@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/CMakeLists.txt">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/CMakeLists.txt" />
+              <option name="originalContent" value="cmake_minimum_required(VERSION 4.2)&#10;project(ExercicioListaEncadeada)&#10;&#10;set(CMAKE_CXX_STANDARD 20)&#10;&#10;add_executable(ExercicioListaEncadeada main.cpp)&#10;" />
+              <option name="updatedContent" value="cmake_minimum_required(VERSION 4.2)&#10;project(ExercicioListaEncadeada)&#10;&#10;set(CMAKE_CXX_STANDARD 20)&#10;&#10;add_executable(ExercicioListaEncadeada main.cpp)&#10;&#10;# Custom &quot;run&quot; target so you can build+run with a single command:&#10;#   cmake --build &lt;build-dir&gt; --target run&#10;# It will ensure the executable is built and then execute it from the project root.&#10;add_custom_target(run&#10;&#9;DEPENDS ExercicioListaEncadeada&#10;&#9;COMMAND $&lt;TARGET_FILE:ExercicioListaEncadeada&gt;&#10;&#9;WORKING_DIRECTORY ${CMAKE_PROJECT_DIR}&#10;)&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
